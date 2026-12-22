@@ -18,9 +18,3 @@
 
 ### 📕 Latest Blog Posts   
 
-<a href ="https://peterica.tistory.com/1138"> [AI 에이전트] 전체 로드맵 - 텍스트 표현부터 멀티 에이전트&middot;LLMOps까지 </a> <br>
-<a href ="https://peterica.tistory.com/1137"> [독후감] 김주환의 그릿(GRIT) </a> <br>
-<a href ="https://peterica.tistory.com/1136"> [ 라이딩 스토리] 동해안 국토종주 완주, 2박 3일간의 400.9km 라이딩 </a> <br>
-<a href ="https://peterica.tistory.com/1135"> [ 라이딩 스토리] 북한강 국토종주 완주, 춘천-서울 116.8km 라이딩 </a> <br>
-<a href ="https://peterica.tistory.com/1134"> [ 라이딩 스토리] 서울-부산 국토종주 완주, 3일간의 558km 라이딩 </a> <br>
-<a href ="https://peterica.tistory.com/1133"> [독후감] 필연적 혼자의 시대 </a> <br>
