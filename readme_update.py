@@ -6,6 +6,12 @@ ssl._create_default_https_context = ssl._create_unverified_context
 
 # rss 추출
 feed = feedparser.parse("https://peterica.tistory.com/rss")
+entries = feed.get('entries') or []
+
+# RSS 응답이 비어 있으면 기존 README.md를 유지 (덮어쓰기 방지)
+if not entries:
+    print("No RSS entries fetched; keeping existing README.md")
+    raise SystemExit(0)
 
 # README 양식
 markdown_text = """
@@ -31,7 +37,7 @@ markdown_text = """
 """
 
 # 최근 블로그 추가
-for i in feed['entries'][:6]:
+for i in entries[:6]:
     markdown_text += f"<a href =\"{i['link']}\"> {i['title']} </a> <br>\n"
     # print(i['link'], i['title'])
 
